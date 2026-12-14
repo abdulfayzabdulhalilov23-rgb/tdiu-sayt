@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toshkent davlat iqtisodiyot universiteti</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #f7f6f2;
+      color: #1f2328;
+      line-height: 1.65;
+    }
+
+    a {
+      color: #123e6b;
+    }
+
+    header {
+      background-color: #123e6b;
+      color: #ffffff;
+      padding: 28px 20px;
+      border-bottom: 4px solid #c59b27;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .site-title {
+      margin: 0 0 6px 0;
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    .site-subtitle {
+      margin: 0;
+      font-size: 15px;
+      color: #dce6f1;
+    }
+
+    nav {
+      background-color: #ffffff;
+      border-bottom: 1px solid #d8d5cc;
+      padding: 12px 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      color: #1f2328;
+    }
+
+    nav a:hover {
+      color: #123e6b;
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 32px 0 48px 0;
+    }
+
+    section {
+      background-color: #ffffff;
+      border: 1px solid #dedbd2;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 22px;
+      font-weight: normal;
+      color: #123e6b;
+      border-bottom: 1px solid #e6e3da;
+      padding-bottom: 8px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .stat-box {
+      background-color: #faf9f6;
+      border: 1px solid #e3e0d6;
+      padding: 14px;
+    }
+
+    .stat-number {
+      font-size: 22px;
+      font-weight: bold;
+      color: #123e6b;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: #4a5058;
+      margin-top: 4px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    input[type="text"],
+    select {
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #b8b4a8;
+      background-color: #ffffff;
+      color: #1f2328;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e5e2d9;
+    }
+
+    th {
+      background-color: #f3f1eb;
+      color: #1f2328;
+      font-weight: bold;
+    }
+
+    ul.clean-list {
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 8px;
+    }
+
+    .contact-row {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    footer {
+      background-color: #e9e6de;
+      border-top: 1px solid #d2cec2;
+      padding: 20px;
+      font-size: 13px;
+      color: #464b52;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">Toshkent davlat iqtisodiyot universiteti</h1>
+      <p class="site-subtitle">Iqtisodiyot, moliya, menejment va raqamli iqtisodiyot yo‘nalishlari bo‘yicha oliy ta’lim muassasasi</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container">
+      <ul>
+        <li><a href="#haqida">Universitet haqida</a></li>
+        <li><a href="#yonalishlar">Ta’lim yo‘nalishlari</a></li>
+        <li><a href="#hamkorlik">Xalqaro hamkorlik</a></li>
+        <li><a href="#qabul">Qabul va bog‘lanish</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <section id="haqida">
+        <h2>Universitet haqida</h2>
+        <p>
+          Toshkent davlat iqtisodiyot universiteti Markaziy Osiyodagi yetakchi iqtisodiy oliy ta’lim muassasalaridan biridir.
+          Universitetda iqtisodiy nazariya, moliya va bank ishi, buxgalteriya hisobi, menejment, marketing hamda raqamli iqtisodiyot
+          yo‘nalishlari bo‘yicha bakalavr, magistratura va tayanch doktorantura bosqichlarida kadrlar tayyorlanadi.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-number">49 000+</div>
+            <div class="stat-label">Talabalar soni</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">1 260+</div>
+            <div class="stat-label">Professor-o‘qituvchilar</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">14</div>
+            <div class="stat-label">Fakultetlar</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">11</div>
+            <div class="stat-label">Qo‘shma ta’lim dasturlari</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="yonalishlar">
+        <h2>Ta’lim yo‘nalishlari</h2>
+        <p>Kerakli bosqichni tanlang yoki yo‘nalish nomi bo‘yicha qidiring:</p>
+
+        <div class="controls">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Masalan: Moliya, Raqamli iqtisodiyot, Audit..."
+            onkeyup="filterPrograms()"
+          />
+          <select id="levelSelect" onchange="filterPrograms()">
+            <option value="all">Barcha bosqichlar</option>
+            <option value="Bakalavr">Bakalavr</option>
+            <option value="Magistratura">Magistratura</option>
+            <option value="Qo‘shma dastur">Qo‘shma dastur</option>
+          </select>
+        </div>
+
+        <table id="programsTable">
+          <thead>
+            <tr>
+              <th>Yo‘nalish nomi</th>
+              <th>Bosqich</th>
+              <th>Asosiy yo‘nalish</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-level="Bakalavr">
+              <td>Iqtisodiyot (tarmoqlar va sohalar bo‘yicha)</td>
+              <td>Bakalavr</td>
+              <td>Makro va mikroiqtisodiy tahlil</td>
+            </tr>
+            <tr data-level="Bakalavr">
+              <td>Moliya va moliyaviy texnologiyalar</td>
+              <td>Bakalavr</td>
+              <td>Moliyaviy boshqaruv va fintex</td>
+            </tr>
+            <tr data-level="Bakalavr">
+              <td>Bank ishi va auditi</td>
+              <td>Bakalavr</td>
+              <td>Bank faoliyati, nazorat va hisob</td>
+            </tr>
+            <tr data-level="Bakalavr">
+              <td>Raqamli iqtisodiyot</td>
+              <td>Bakalavr</td>
+              <td>Ma’lumotlar tahlili va raqamli yechimlar</td>
+            </tr>
+            <tr data-level="Bakalavr">
+              <td>Menejment va biznes tahlili</td>
+              <td>Bakalavr</td>
+              <td>Korporativ boshqaruv va loyihalar</td>
+            </tr>
+            <tr data-level="Magistratura">
+              <td>Xalqaro iqtisodiyot va tashqi iqtisodiy faoliyat</td>
+              <td>Magistratura</td>
+              <td>Jahon bozori va savdo siyosati</td>
+            </tr>
+            <tr data-level="Magistratura">
+              <td>Korporativ moliya va qimmatli qog‘ozlar bozori</td>
+              <td>Magistratura</td>
+              <td>Investitsiya va moliyaviy strategiya</td>
+            </tr>
+            <tr data-level="Qo‘shma dastur">
+              <td>Xalqaro biznes va menejment</td>
+              <td>Qo‘shma dastur</td>
+              <td>Xorijiy hamkor OTMlar bilan qo‘shma dastur</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="hamkorlik">
+        <h2>Xalqaro hamkorlik va ilmiy faoliyat</h2>
+        <p>
+          Universitet xorijiy oliy o‘quv yurtlari bilan almashinuv dasturlari, qo‘shma o‘quv rejalari hamda ilmiy konferensiyalar
+          orqali hamkorlik qiladi. Talabalar uchun ilmiy maqolalar chop etish, amaliyot o‘tash va kasbiy rivojlanish imkoniyatlari mavjud.
+        </p>
+        <ul class="clean-list">
+          <li>Xorijiy universitetlar bilan qo‘shma bakalavr va magistratura dasturlari</li>
+          <li>Talabalar amaliyoti va bitiruvchilarni ish bilan ta’minlashga ko‘maklashish</li>
+          <li>Ilmiy jurnallar, tadqiqot markazlari va iqtisodiy seminarlar</li>
+        </ul>
+      </section>
+
+      <section id="qabul">
+        <h2>Manzil va bog‘lanish</h2>
+        <div class="contact-row"><strong>Manzil:</strong> Toshkent shahri, Islom Karimov ko‘chasi, 49-uy</div>
+        <div class="contact-row"><strong>Rasmiy veb-sayt:</strong> <a href="https://tsue.uz" target="_blank" rel="noopener noreferrer">tsue.uz</a></div>
+        <div class="contact-row"><strong>Elektron pochta:</strong> admission@tsue.uz</div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      Toshkent davlat iqtisodiyot universiteti haqida ma’lumot sahifasi.
+    </div>
+  </footer>
+
+  <script>
+    function filterPrograms() {
+      var searchValue = document.getElementById("searchInput").value.toLowerCase();
+      var levelValue = document.getElementById("levelSelect").value;
+      var rows = document.querySelectorAll("#programsTable tbody tr");
+
+      for (var i = 0; i < rows.length; i++) {
+        var rowText = rows[i].textContent.toLowerCase();
+        var rowLevel = rows[i].getAttribute("data-level");
+
+        var matchesSearch = rowText.indexOf(searchValue) !== -1;
+        var matchesLevel = levelValue === "all" || rowLevel === levelValue;
+
+        if (matchesSearch && matchesLevel) {
+          rows[i].style.display = "";
+        } else {
+          rows[i].style.display = "none";
+        }
+      }
+    }
+  </script>
+</body>
+</html>
